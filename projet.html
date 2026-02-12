@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Projets</title>
+
+  <meta name="description" content="Découvrez les projets locaux et internationaux réalisés par Archipro International : résidences, bâtiments commerciaux, projets urbains.">
+<meta property="og:title" content="Nos Projets - Archipro International">
+<meta property="og:description" content="Projets d'architecture par Archipro International, en local et à l'international.">
+<meta property="og:image" content="https://www.ton-site.com/img/hero-projets.jpg">
+<meta property="og:url" content="https://www.ton-site.com/projets.html">
+<link rel="icon" href="img/favicon.png" type="image/x-icon">
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <header>
+    <img src="img/logo.jpg" alt="logo">
+    <nav>
+        <a href="index.html">Accueil</a>
+        <a href="cabinet.html">Cabinet</a>
+        <a href="services.html">Nos prestations</a>
+        <a href="projet.html">Projets</a>
+    </nav>
+  </header>
+  <main>
+    <section class="hero-projets">
+  <div class="hero-text">
+    <h1>Nos Projets</h1>
+  </div>
+</section>
+
+<!-- Filtres -->
+<section class="projects">
+  <h2>Nos Réalisations</h2>
+
+  <div class="project-grid">
+
+    <div class="project-card">
+      <img src="img/d1.jpg" alt="Projet 1">
+      <h3 class="project-title">Projets Résidentiels</h3>
+      <div class="overlay"><a href="#">Voir plus</a></div>
+    </div>
+
+    <div class="project-card">
+      <img src="img/i1.jpg" alt="Projet 2">
+      <h3 class="project-title">Bâtiments administratifs</h3>
+      <div class="overlay"><a href="#">Voir plus</a></div>
+    </div>
+
+    <div class="project-card">
+      <img src="img/p1.jpg" alt="Projet 3">
+      <h3 class="project-title">Agences Bancaires</h3>
+      <div class="overlay"><a href="#">Voir plus</a></div>
+    </div>
+
+    <div class="project-card">
+      <img src="img/san1.JPG" alt="Projet 4">
+      <h3 class="project-title">Complexe commercial</h3>
+      <div class="overlay"><a href="#">Voir plus</a></div>
+    </div>
+
+    <div class="project-card">
+      <img src="img/base 1.jpg" alt="Projet 7">
+      <h3 class="project-title">Base vie</h3>
+      <div class="overlay"><a href="#">Voir plus</a></div>
+    </div>
+
+    <div class="project-card">
+      <img src="img/lt 1.jpg" alt="Projet 8">
+      <h3 class="project-title">Centre éducatifs</h3>
+      <div class="overlay"><a href="#">Voir plus</a></div>
+    </div>
+
+    <div class="project-card">
+      <img src="img/mo 4.JPG" alt="Projet 10">
+      <h3 class="project-title">Mausolées</h3>
+      <div class="overlay"><a href="#">Voir plus</a></div>
+    </div>
+
+  </div>
+</section>
+
+  </main>
+
+   <footer class="orange-footer">
+  <div class="footer-inner">
+    <h2>Contactez Nous</h2>
+    <div class="footer-grid">
+      <div class="footer-item">
+        <p><i class="fas fa-envelope"></i> <strong>Email :</strong><br>
+        <a href="mailto:ngomoarchitecture@yahoo.fr">ngomoarchitecture@yahoo.fr</a></p>
+      </div>
+      <div class="footer-item">
+        <p><i class="fas fa-phone"></i> <strong>Numéro de téléphone :</strong><br>
+        <p>+241 77 30 06 06 / 66 30 06 06</p>
+      </div>
+      <div class="footer-item">
+        <p><i class="fas fa-map-marker-alt"></i> <strong>Adresse :</strong><br>
+        B.P.6357, Libreville, Gabon</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2025 Archipro International – Tous droits réservés par <strong>KHANSU GROUP</strong></p>
+    </div>
+  </div>
+</footer>
+
+
+  <div id="loader">
+    <div class="spinner"></div>
+  </div>
+  
+</body>
+<div id="lightbox" class="lightbox">
+  <div class="lightbox-content">
+    <div class="carousel">
+      <img id="carousel-img" src="" alt="">
+      <div class="lightbox-controls">
+        <button id="prev-btn">&#10094;</button>
+        <button id="next-btn">&#10095;</button>
+      </div>
+    </div>
+    <div class="lightbox-text">
+      <h2 id="lightbox-title">Titre du projet</h2>
+      <p id="lightbox-desc">Description du projet</p>
+    </div>
+    <span class="lightbox-close">&times;</span>
+  </div>
+</div>
+
+</html>
+<script>
+  // Animation du loader au clic sur les liens
+  document.querySelectorAll('a').forEach(link => {
+    link.addEventListener('click', function(e) {
+      const href = link.getAttribute('href');
+      if (!href || href.startsWith('#') || href.startsWith('javascript')) return;
+
+      e.preventDefault();
+      document.getElementById('loader').classList.add('active');
+
+      setTimeout(() => {
+        window.location.href = href;
+      }, 800);
+    });
+  });
+
+  // Masquer le loader au chargement complet de la page
+  window.addEventListener('load', () => {
+    document.getElementById('loader').classList.remove('active');
+  });
+
+  // Lightbox
+  const lightbox = document.getElementById('lightbox');
+  const lightboxImg = document.getElementById('carousel-img');
+  const lightboxTitle = document.getElementById('lightbox-title');
+  const lightboxDesc = document.getElementById('lightbox-desc');
+  const closeBtn = document.querySelector('.lightbox-close');
+
+  const imageGroups = {
+
+  'img/d1.jpg': {
+    images: ['img/d2.jpg', 'img/d3.jpg', 'img/d4.jpg', 'img/d5.jpg', 'img/d6.jpg', 'img/d7.jpg', 'img/d8.jpg', 'img/d9.jpg','img/ro2.JPG', 'img/ro3.JPG', 'img/ro4.JPG', 'img/ro5.JPG', 'img/sib 1.JPG', 'img/sib 2.JPG', 'img/sib 3.JPG','img/sib 5.JPG'],
+    title: 'Projets Résidentiels',
+    desc: 'Ensemble de plusieurs villas R+1 dont la cité sportive de Sibang réalisé pour acceuillir les équipes sportives durant la CAN 2012 .'
+  },
+  'img/i1.jpg': {
+    images: ['img/i2.jpg', 'img/i3.jpg', 'img/i4.jpg', 'img/i5.jpg', 'img/i6.jpg', 'img/i7.jpg','img/cc 2.jpg', 'img/cc 3.jpg', 'img/cc 4.jpg', 'img/cc 5.jpg','img/cc 1.jpg'],
+    title: 'Siège de Perenco et Bâtiment annexe de la chambre de commerce  ',
+    desc: 'Immeuble R+2 situé dans la zone industrielle de Port-Gentil et en face du musée national au centre ville.'
+  },
+  'img/p1.jpg': {
+    images: ['img/p2.jpg', 'img/p3.jpg', 'img/p4.jpg', 'img/p5.jpg', 'img/p6.jpg', 'img/p7.jpg', 'img/p8.jpg', 'img/p9.jpg','img/ugb2.JPG', 'img/ugb3.JPG', 'img/ugb4.JPG', 'img/ugb5.JPG','img/ugb1.JPG'],
+    title: 'Agence UGB',
+    desc: 'Bâtiment de plain-pied situé à Bitam et Okala.'
+  },
+  'img/san1.JPG': {
+    images: ['img/san2.JPG', 'img/san3.JPG', 'img/san4.JPG', 'img/san5.JPG', 'img/san6.JPG', 'img/san7.JPG'],
+    title: 'Magasin SAN-GEL',
+    desc: 'Centre commercial situé à Okala, dans la banlieue nord de Libreville.'
+  },
+  
+  'img/base 1.jpg': {
+    images: ['img/base 2.jpg', 'img/base 3.jpg', 'img/base 4.jpg', 'img/base 5.jpg', 'img/base 6.jpg', 'img/base 7.jpg'],
+    title: 'Base vie – Parc d’Akanda',
+    desc: 'Camp de surveillance de l’Agence Nationale des Parcs Nationaux (ANPN), dédié au parc d’Akanda.'
+  },
+  'img/lt 1.jpg': {
+    images: ['img/lt 2.jpg', 'img/lt 3.jpg', 'img/lt 4.jpg', 'img/lt 5.jpg', 'img/lt 6.jpg', 'img/lt 7.jpg'],
+    title: 'Centre de formation en logistique et transport',
+    desc: 'Établissement de formation professionnelle situé dans la banlieue nord de Libreville, à Avorbam. <strong> NB : </strong> Le cabinet ARCHIPRO INTERNATIONAL a assuré une mission de maîtrise d’œuvre d’exécution.'
+  },
+  'img/mo 4.JPG': {
+    images: ['img/mo 1.JPG', 'img/mo 2.JPG', 'img/mo 3.JPG', 'img/mo 5.JPG', 'img/mo 6.JPG', 'img/mo 7.JPG', 'img/mo 8.JPG'],
+    title: 'Mausolée',
+    desc: 'Ouvrage funéraire réalisé en mémoire et en hommage des défunts.'
+  },
+ 
+}
+
+
+let currentGroup = [];
+let currentIndex = 0;
+
+function updateLightbox(group) {
+  lightboxImg.src = group.images[0];
+  lightboxTitle.textContent = group.title;
+  lightboxDesc.innerHTML = group.desc;
+}
+
+// ✅ Clic sur l'image (optionnel, tu peux le garder si tu veux que cliquer sur l'image aussi ouvre la lightbox)
+document.querySelectorAll('.project-card img').forEach(img => {
+  img.addEventListener('click', () => {
+    const src = img.getAttribute('src');
+    const group = imageGroups[src];
+
+    if (group) {
+      currentGroup = group.images;
+      currentIndex = 0;
+      updateLightbox(group);
+      lightbox.style.display = 'block';
+    } else {
+      console.warn(`Aucune entrée trouvée pour l'image : ${src}`);
+    }
+  });
+});
+
+// ✅ Nouveau : clic sur "Voir plus"
+document.querySelectorAll('.project-card .overlay a').forEach(link => {
+  link.addEventListener('click', (e) => {
+    e.preventDefault(); // empêche le scroll vers le haut
+
+    const projectCard = link.closest('.project-card');
+    const img = projectCard.querySelector('img');
+    const src = img.getAttribute('src');
+    const group = imageGroups[src];
+
+    if (group) {
+      currentGroup = group.images;
+      currentIndex = 0;
+      updateLightbox(group);
+      lightbox.style.display = 'block';
+    } else {
+      console.warn(`Aucune entrée trouvée pour l'image : ${src}`);
+    }
+  });
+});
+
+document.getElementById('prev-btn').addEventListener('click', () => {
+  if (currentGroup.length > 0) {
+    currentIndex = (currentIndex - 1 + currentGroup.length) % currentGroup.length;
+    lightboxImg.src = currentGroup[currentIndex];
+  }
+});
+
+document.getElementById('next-btn').addEventListener('click', () => {
+  if (currentGroup.length > 0) {
+    currentIndex = (currentIndex + 1) % currentGroup.length;
+    lightboxImg.src = currentGroup[currentIndex];
+  }
+});
+
+closeBtn.addEventListener('click', () => {
+  lightbox.style.display = 'none';
+});
+
+window.addEventListener('click', (e) => {
+  if (e.target === lightbox) {
+    lightbox.style.display = 'none';
+  }
+});
+
+</script>
+
+

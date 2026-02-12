@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Services</title>
+
+  <meta name="description" content="Nos services : conception architecturale, aménagement intérieur, suivi de chantier, urbanisme et plus. Découvrez nos prestations.">
+<meta property="og:title" content="Nos Services - Archipro International">
+<meta property="og:description" content="Archipro International propose des services complets en architecture et urbanisme.">
+<meta property="og:image" content="https://www.ton-site.com/img/hero-services.jpg">
+<meta property="og:url" content="https://www.ton-site.com/services.html">
+<link rel="icon" href="img/favicon.png" type="image/x-icon">
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <header>
+    <img src="img/logo.jpg" alt="logo">
+    <nav>
+      <a href="index.html">Accueil</a>
+      <a href="cabinet.html">Cabinet</a>
+      <a href="services.html">Nos prestations</a>
+      <a href="projet.html">Projets</a>
+    </nav>
+  </header>
+
+  <main>
+
+  <!-- HERO Services -->
+  <section class="hero-services">
+    <div class="hero-text">
+      <h1>Nos prestations</h1>
+    </div>
+  </section>
+
+  <!-- Section Services -->
+  <section class="services-section">
+    <h2>Ce que nous proposons</h2>
+
+    <div class="services-grid">
+
+      <div class="service-card">
+        <h3>Conseil</h3>
+        <ul class="dash-list">
+          <li>Programmation et faisabilité de tous projets à caractères immobiliers;</li>
+          <li>Expertise immobilière;</li>
+          <li>Assistance aux appels d'offres;</li>
+          <li>Assistance aux opérations de réception.</li>
+        </ul>
+      </div>
+
+      <div class="service-card">
+        <h3>Etudes architecturales et ingénierie</h3>
+        <ul class="dash-list">
+          <li>Les études préliminaires (relevés, esquisse, avant-projet sommaire),</li>
+          <li>La constitution du dossier de permis de construire,</li>
+          <li>Les études d'exécution (avant-projet détaillé, dossier d'appel d'offre),</li>
+          <li>Les études de structure (Béton armé, métal, bois),</li>
+          <li>L’assistance aux études d’urbanisme</li>
+        </ul>
+      </div>
+
+      <div class="service-card">
+        <h3>Maîtrise d'œuvre déléguée</h3>
+        <ul class="dash-list">
+          <li>Expertise immobilière,</li>
+          <li>Direction d'exécution des travaux (contrôle de chantier, assistance aux opérations de réceptions, comptabilités de travaux, suivi des garanties annuelle et décennale).</li>
+          <li>Ordonnancement, pilotage et coordination des traveaux (O.P.C)</li>
+        </ul>
+      </div>
+
+      <div class="service-card">
+        <h3>Assistance au Maître d’ouvrage</h3>
+        <ul class="dash-list">
+          <li>Obtention du permis de construire (visa de la Commission Permanente d’attribution, implantation cadastrale),</li>
+          <li>Conseil </li>
+        </ul>
+      </div>
+
+    </div>
+  </section>
+
+</main>
+
+  
+   <footer class="orange-footer">
+  <div class="footer-inner">
+    <h2>Contactez Nous</h2>
+    <div class="footer-grid">
+      <div class="footer-item">
+        <p><i class="fas fa-envelope"></i> <strong>Email :</strong><br>
+        <a href="mailto:ngomoarchitecture@yahoo.fr">ngomoarchitecture@yahoo.fr</a></p>
+      </div>
+      <div class="footer-item">
+        <p><i class="fas fa-phone"></i> <strong>Numéro de téléphone :</strong><br>
+        <p>+241 77 30 06 06 / 66 30 06 06</p>
+      </div>
+      <div class="footer-item">
+        <p><i class="fas fa-map-marker-alt"></i> <strong>Adresse :</strong><br>
+        B.P.6357, Libreville, Gabon</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2025 Archipro International – Tous droits réservés par <strong>KHANSU GROUP</strong></p>
+    </div>
+  </div>
+</footer>
+
+
+  <div id="loader">
+    <div class="spinner"></div>
+  </div>
+  
+</body>
+</html>
+
+<script>
+    // Sélectionne tous les liens internes
+    const links = document.querySelectorAll('a');
+  
+    links.forEach(link => {
+      link.addEventListener('click', function(e) {
+        const href = link.getAttribute('href');
+        // Ignore les ancres ou les liens vides
+        if (href.startsWith('#') || href === '' || href.startsWith('javascript')) return;
+  
+        e.preventDefault(); // Empêche la navigation immédiate
+        document.getElementById('loader').classList.add('active');
+  
+        // Attends un peu avant de changer la page (0.8s)
+        setTimeout(() => {
+          window.location.href = href;
+        }, 800);
+      });
+    });
+  
+    // Pour cacher le loader au chargement de la page
+    window.addEventListener('load', () => {
+      document.getElementById('loader').classList.remove('active');
+    });
+  </script>

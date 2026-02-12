@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cabinet</title>
+  <meta name="description" content="Découvrez Archipro International, cabinet d'architecture reconnu pour ses projets innovants, son expertise et son engagement envers des constructions modernes et durables.">
+  <meta name="keywords" content="architecture, cabinet d'architecture, Archipro International, design architectural, projets urbains, urbanisme, Libreville, Gabon">
+  <meta name="author" content="Archipro International">
+  <meta property="og:title" content="Notre Cabinet - Archipro International">
+  <meta property="og:description" content="Découvrez Archipro International, cabinet d'architecture reconnu pour ses projets innovants, modernes et durables.">
+  <meta property="og:image" content="https://www.ton-site.com/img/hero-cabinet.jpg">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://www.ton-site.com/cabinet.html">
+  <link rel="icon" href="img/favicon.png" type="image/x-icon">
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <header>
+    <img src="img/logo.jpg" alt="logo">
+    <nav>
+        <a href="index.html">Accueil</a>
+        <a href="cabinet.html">Cabinet</a>
+        <a href="services.html">Nos prestations</a>
+        <a href="projet.html">Projets</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero-cabinet">
+      <div class="hero-text">
+        <h1>Notre Cabinet</h1>
+      </div>
+    </section>
+  
+    <!-- Présentation du Cabinet -->
+    <section class="cabinet-about">
+      <div class="cabinet-container">
+        <div class="cabinet-text">
+          <h2>Qui sommes-nous ?</h2>
+          <p>
+Le cabinet ARCHI Pro INTERNATIONAL est une Société à Responsabilité Limitée (SARL), 
+fournissant des prestations d’architecture et d’ingénierie de bâtiments, 
+de missions de maîtrise d' ouvrage déléguée, de maîtrise d' oeuvre, 
+d'expertise immobilière et de conseil. Il a été créé et inscrit au 
+Registre du Commerce le 26 juillet 2002 sous la dénomination ARCHIPRO. En février
+2009, le Cabinet ARCHIPRO a modifié formellement sa dénomination qui est 
+maintenant ARCHIPRO INTERNATIONAL. Le Promoteur de cette entreprise est Monsieur 
+NGOMO Thierry, Architecte DEIAU (Diplômé de l’Ecole Inter- Etat d’Architecture 
+et d’Urbanisme), Expert près la Cour d'appel de Libreville, Officier du Mérite Gabonais.
+          </p>
+          <p>
+            Le cabinet ARCHIPRO INTERNATIONAL s'engage à offrir des solutions architecturales uniques adaptées aux besoins spécifiques des clients, qu'ils soient locaux ou internationaux.
+          </p>
+        </div>
+        <div class="cabinet-image">
+          <img src="img/reunion.JPG" alt="Notre Cabinet">
+        </div>
+      </div>
+    </section>
+  </main>
+  
+   <footer class="orange-footer">
+  <div class="footer-inner">
+    <h2>Contactez Nous</h2>
+    <div class="footer-grid">
+      <div class="footer-item">
+        <p><i class="fas fa-envelope"></i> <strong>Email :</strong><br>
+        <a href="mailto:ngomoarchitecture@yahoo.fr">ngomoarchitecture@yahoo.fr</a></p>
+      </div>
+      <div class="footer-item">
+        <p><i class="fas fa-phone"></i> <strong>Numéro de téléphone :</strong><br>
+        <p>+241 77 30 06 06 / 66 30 06 06</p>
+      </div>
+      <div class="footer-item">
+        <p><i class="fas fa-map-marker-alt"></i> <strong>Adresse :</strong><br>
+        B.P.6357, Libreville, Gabon</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2025 Archipro International – Tous droits réservés par <strong>KHANSU GROUP</strong></p>
+    </div>
+  </div>
+</footer>
+
+
+  <div id="loader">
+    <div class="spinner"></div>
+  </div>
+  
+</body>
+</html>
+
+<script>
+    // Sélectionne tous les liens internes
+    const links = document.querySelectorAll('a');
+  
+    links.forEach(link => {
+      link.addEventListener('click', function(e) {
+        const href = link.getAttribute('href');
+        // Ignore les ancres ou les liens vides
+        if (href.startsWith('#') || href === '' || href.startsWith('javascript')) return;
+  
+        e.preventDefault(); // Empêche la navigation immédiate
+        document.getElementById('loader').classList.add('active');
+  
+        // Attends un peu avant de changer la page (0.8s)
+        setTimeout(() => {
+          window.location.href = href;
+        }, 800);
+      });
+    });
+  
+    // Pour cacher le loader au chargement de la page
+    window.addEventListener('load', () => {
+      document.getElementById('loader').classList.remove('active');
+    });
+  </script>
